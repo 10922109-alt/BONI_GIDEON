@@ -1,0 +1,66 @@
+/* Base / overall page styling */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7ff; /* background color */
+  color: #1b1b2a;
+  line-height: 1.6;
+}
+
+/* Header styling */
+.page-header {
+  padding: 40px 20px 10px;
+  text-align: center;
+}
+
+.page-header h1 {
+  margin: 0;
+  color: #243b6b; /* heading color */
+}
+
+.bio {
+  max-width: 700px;
+  margin: 12px auto 0;
+  color: #3a3a55;
+  padding: 0 10px;
+}
+
+/* Main content cards */
+.content {
+  padding: 20px;
+  display: grid;
+  gap: 18px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #2d5b4f; /* another heading color */
+}
+
+/* Link styling */
+.email-link {
+  color: #1f7a8c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 22px 10px 34px;
+  color: #6b6b7a;
+  font-size: 0.95rem;
+}
